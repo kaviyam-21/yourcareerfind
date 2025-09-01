@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+@layer components {
+  .chat-message {
+    @apply p-4 rounded-lg mb-4 max-w-4xl;
+  }
+  
+  .user-message {
+    @apply bg-career-500 text-white ml-auto;
+  }
+  
+  .assistant-message {
+    @apply bg-white border border-gray-200 shadow-sm;
+  }
+  
+  .roadmap-item {
+    @apply p-3 bg-gray-50 rounded-md border-l-4 border-career-400 mb-2;
+  }
+  
+  .skill-tag {
+    @apply inline-block bg-career-100 text-career-800 px-2 py-1 rounded-full text-sm font-medium mr-2 mb-1;
+  }
+  
+  .confidence-badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+  
+  .confidence-high {
+    @apply bg-green-100 text-green-800;
+  }
+  
+  .confidence-medium {
+    @apply bg-yellow-100 text-yellow-800;
+  }
+  
+  .confidence-low {
+    @apply bg-red-100 text-red-800;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .gradient-text {
+    @apply bg-gradient-to-r from-career-600 to-primary-600 bg-clip-text text-transparent;
+  }
+}

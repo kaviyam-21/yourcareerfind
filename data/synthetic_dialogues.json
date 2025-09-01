@@ -1,0 +1,60 @@
+[
+    {
+      "input": "I'm a recent computer science graduate interested in working with data and machine learning.",
+      "output": {
+        "roles": [
+          {
+            "title": "Data Scientist",
+            "fit_reason": "CS background provides strong foundation for data science career with programming and analytical skills",
+            "confidence_score": 0.89,
+            "top_skills": ["Python programming", "Machine learning", "Statistical analysis", "Data visualization", "SQL"],
+            "roadmap": {
+              "thirty_days": [
+                {"task": "Complete Python for Data Science course", "description": "Master pandas, numpy, and matplotlib", "resources": ["Coursera", "DataCamp"]},
+                {"task": "Learn SQL fundamentals", "description": "Build database querying skills", "resources": ["SQLBolt", "W3Schools"]}
+              ],
+              "sixty_days": [
+                {"task": "Complete machine learning course", "description": "Understand ML algorithms and scikit-learn", "resources": ["Andrew Ng Course", "Scikit-learn docs"]},
+                {"task": "Build 2-3 data projects", "description": "Create portfolio demonstrating data skills", "resources": ["Kaggle datasets", "GitHub"]}
+              ],
+              "ninety_days": [
+                {"task": "Participate in Kaggle competitions", "description": "Apply skills to real ML challenges", "resources": ["Kaggle competitions", "Kaggle Learn"]},
+                {"task": "Apply to junior data scientist roles", "description": "Target entry-level positions", "resources": ["LinkedIn", "AngelList"]}
+              ]
+            },
+            "resume_snippet": "Computer Science graduate with data science project portfolio and machine learning expertise"
+          }
+        ],
+        "reasoning": "Strong technical foundation makes data science a natural fit with clear learning path"
+      }
+    },
+    {
+      "input": "I've been in marketing for 5 years but want to transition into tech without starting over completely.",
+      "output": {
+        "roles": [
+          {
+            "title": "Product Marketing Manager", 
+            "fit_reason": "Leverages existing marketing expertise while moving into tech product environment",
+            "confidence_score": 0.92,
+            "top_skills": ["Product positioning", "Go-to-market strategy", "User research", "Content marketing", "Analytics"],
+            "roadmap": {
+              "thirty_days": [
+                {"task": "Learn product management basics", "description": "Understand tech product lifecycle and metrics", "resources": ["Product School", "First Round Review"]},
+                {"task": "Study SaaS business models", "description": "Understand subscription and growth metrics", "resources": ["SaaS blogs", "Industry reports"]}
+              ],
+              "sixty_days": [
+                {"task": "Build tech industry knowledge", "description": "Learn software development basics and terminology", "resources": ["Codecademy", "Tech blogs"]},
+                {"task": "Create tech-focused marketing portfolio", "description": "Reframe existing work for tech audience", "resources": ["Portfolio templates", "Case study formats"]}
+              ],
+              "ninety_days": [
+                {"task": "Network with product teams", "description": "Connect with tech product managers and marketers", "resources": ["ProductHunt meetups", "LinkedIn groups"]},
+                {"task": "Apply to product marketing roles", "description": "Target SaaS and tech companies", "resources": ["AngelList", "Built In"]}
+              ]
+            },
+            "resume_snippet": "Marketing professional with 5+ years experience transitioning to product marketing in tech sector"
+          }
+        ],
+        "reasoning": "Product marketing bridges existing skills with tech industry knowledge requirements"
+      }
+    }
+  ]
